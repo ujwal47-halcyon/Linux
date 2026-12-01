@@ -2,7 +2,7 @@
 
 ## Progress
 
-<badge>Completed: 10 levels</badge>
+<badge>Completed: 13 levels</badge>
 
 Completed **OverTheWire Bandit levels 0 through 9** on 14 November 2026.
 
