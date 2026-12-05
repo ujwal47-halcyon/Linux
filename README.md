@@ -14,10 +14,10 @@ My notes and screenshots from working through [Bandit](https://overthewire.org/w
 | 5 → 6 | `find` by size | [view](proofs/level-05-06) |
 | 6 → 7 | `find` by owner, group and size | [view](proofs/level-06-07) |
 | 7 → 8 | Searching inside a file | [view](proofs/level-07-08) |
-| 8 → 9 | `sort` and `uniq` | — |
+| 8 → 9 | `sort` and `uniq` | [view](proofs/level-08-09) |
 | 9 → 10 | `strings` and `grep` | [view](proofs/level-09-10) |
 | 10 → 11 | Base64 | [view](proofs/level-10-11) |
-| 11 → 12 | ROT13 with `tr` | — |
+| 11 → 12 | ROT13 with `tr` | [view](proofs/level-11-12) |
 | 12 → 13 | [Hex dumps and compression](notes/level-12-compression-chain.md) | [view](proofs/level-12-13) |
 | 13 → 14 | SSH key authentication | [view](proofs/level-13-14) |
 | 14 → 15 | Local service over `telnet` | [view](proofs/level-14-15) |
