@@ -1,6 +1,6 @@
-# Linux Command Notes — Bandit Levels 0–9
+# Linux Command Notes — Bandit Bandit
 
-A short reference from the first ten OverTheWire Bandit levels. No passwords or challenge credentials are included.
+Commands I used on OverTheWire Bandit.
 
 ## File and directory inspection
 
@@ -51,6 +51,13 @@ find / -user <username> -group <groupname> -size 33c 2>/dev/null
 - `-size 33c` matches files exactly 33 bytes in size.
 - `2>/dev/null` hides permission-denied and other error messages.
 
-## Security note
+## Decoding and network connections
 
-Do not store Bandit passwords, SSH credentials, tokens, or unredacted challenge output in this repository. Keep proof screenshots redacted before committing.
+```bash
+base64 -d data.txt
+telnet localhost 30000
+ncat --ssl localhost 30001
+```
+
+- `base64 -d` decodes a file, not a string passed as an argument.
+- `telnet` is plain text; use `ncat --ssl` when the service expects TLS.

@@ -1,42 +1,31 @@
-# Linux Learning — OverTheWire Bandit
+# Linux practice: OverTheWire Bandit
 
-## Progress
+My notes and screenshots from working through [Bandit](https://overthewire.org/wargames/bandit/), as groundwork for cloud security.
 
-**Current level: Bandit 16**  
-**Latest completed challenge: Bandit 15 → 16**
+**Progress:** levels 0 → 16 done. Next: 16 → 17.
 
-Completed the OverTheWire Bandit challenges from **level 0 through level 15**. The latest work covered:
+| Level | Topic | Screenshots |
+|---|---|---|
+| 0 → 1 | Reading a file | [view](proofs/level-00-01) |
+| 1 → 2 | Filename starting with `-` | [view](proofs/level-01-02) |
+| 2 → 3 | Spaces in filenames | [view](proofs/level-02-03) |
+| 3 → 4 | Hidden files | [view](proofs/level-03-04) |
+| 4 → 5 | Finding the readable file | [view](proofs/level-04-05) |
+| 5 → 6 | `find` by size | [view](proofs/level-05-06) |
+| 6 → 7 | `find` by owner, group and size | [view](proofs/level-06-07) |
+| 7 → 8 | Searching inside a file | [view](proofs/level-07-08) |
+| 8 → 9 | `sort` and `uniq` | — |
+| 9 → 10 | `strings` and `grep` | [view](proofs/level-09-10) |
+| 10 → 11 | Base64 | [view](proofs/level-10-11) |
+| 11 → 12 | ROT13 with `tr` | — |
+| 12 → 13 | [Hex dumps and compression](notes/level-12-compression-chain.md) | [view](proofs/level-12-13) |
+| 13 → 14 | SSH key authentication | [view](proofs/level-13-14) |
+| 14 → 15 | Local service over `telnet` | [view](proofs/level-14-15) |
+| 15 → 16 | TLS with `ncat --ssl` | [view](proofs/level-15-16) |
 
-- **Level 14 → 15:** Connected to the local service with Telnet, submitted the level 14 password, and retrieved the password for level 15.
-- **Level 15 → 16:** Connected to the SSL-enabled service with Netcat using `--ssl`, submitted the level 15 password, and retrieved the password for level 16.
+## Notes
 
-**Next:** Continue with the Bandit level 16 challenge.
+- [Command reference](notes/command-reference.md)
+- [Level 12: compression chain](notes/level-12-compression-chain.md)
 
-## Skills practised
-
-- SSH access and navigating the Bandit environment
-- Linux file and directory commands, including hidden files and unusual filenames
-- Searching files and directories with `find`
-- Inspecting and filtering text with tools such as `grep`, `strings`, `sort`, and `uniq`
-- Working with file permissions, ownership, groups, and file-size constraints
-- Connecting to local network services with `telnet` and `nc`
-- Using SSL/TLS connections with Netcat's `--ssl` option
-
-## Proofs
-
-Redacted terminal screenshots are organized under `proofs/` by challenge range:
-
-- `proofs/Bandit-Level-0-to-1/` through the earlier level folders
-- `proofs/Bandit-Level-13-to-15/`
-- `proofs/Bandit-Level-14-to-15/`
-- `proofs/Bandit-Level-15-to-16/`
-
-Only screenshots with passwords and other sensitive credentials obscured should be committed.
-
-## Security note
-
-Bandit passwords are credentials. Keep original screenshots private and upload only redacted copies. Never commit passwords, SSH credentials, tokens, or unredacted terminal output.
-
-## Scope
-
-This repository records hands-on Linux learning progress through the OverTheWire Bandit wargame. It is not a claim of certification or completion of the full wargame.
+Passwords are masked, following the wargame's request not to publish them.
