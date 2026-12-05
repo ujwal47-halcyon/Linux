@@ -1,27 +1,42 @@
-# Linux Learning — OverTheWire Bandit,
+# Linux Learning — OverTheWire Bandit
 
 ## Progress
 
-<badge>Completed: 13 levels</badge>
+**Current level: Bandit 16**  
+**Latest completed challenge: Bandit 15 → 16**
 
-Completed **OverTheWire Bandit levels 0 through 9** on 14 November 2026.
+Completed the OverTheWire Bandit challenges from **level 0 through level 15**. The latest work covered:
 
-This milestone covers practical Linux command-line work, including:
+- **Level 14 → 15:** Connected to the local service with Telnet, submitted the level 14 password, and retrieved the password for level 15.
+- **Level 15 → 16:** Connected to the SSL-enabled service with Netcat using `--ssl`, submitted the level 15 password, and retrieved the password for level 16.
+
+**Next:** Continue with the Bandit level 16 challenge.
+
+## Skills practised
 
 - SSH access and navigating the Bandit environment
-- Listing files, including hidden files and unusual filenames
-- Reading files with special names and handling option-like filenames
-- Searching nested directories with `find`
-- Filtering and inspecting text with `grep` and `strings`
-- Sorting data and identifying lines that occur only once with `sort` and `uniq`
-- Understanding file ownership, groups, and file-size constraints
+- Linux file and directory commands, including hidden files and unusual filenames
+- Searching files and directories with `find`
+- Inspecting and filtering text with tools such as `grep`, `strings`, `sort`, and `uniq`
+- Working with file permissions, ownership, groups, and file-size constraints
+- Connecting to local network services with `telnet` and `nc`
+- Using SSL/TLS connections with Netcat's `--ssl` option
 
 ## Proofs
 
-The `proofs/` directory contains instructions for adding redacted screenshots. The accompanying proof archive is prepared separately and should be uploaded there.
+Redacted terminal screenshots are organized under `proofs/` by challenge range:
 
-**Security note:** Bandit passwords are credentials. Keep original screenshots private and upload only redacted copies. Never commit passwords, SSH credentials, tokens, or unredacted terminal output.
+- `proofs/Bandit-Level-0-to-1/` through the earlier level folders
+- `proofs/Bandit-Level-13-to-15/`
+- `proofs/Bandit-Level-14-to-15/`
+- `proofs/Bandit-Level-15-to-16/`
+
+Only screenshots with passwords and other sensitive credentials obscured should be committed.
+
+## Security note
+
+Bandit passwords are credentials. Keep original screenshots private and upload only redacted copies. Never commit passwords, SSH credentials, tokens, or unredacted terminal output.
 
 ## Scope
 
-This repository records hands-on learning progress. It is not a claim of certification or completion of the full Bandit wargame. The current milestone is **10 levels completed (0–9)**.
+This repository records hands-on Linux learning progress through the OverTheWire Bandit wargame. It is not a claim of certification or completion of the full wargame.
