@@ -2,7 +2,7 @@
 
 My notes and screenshots from working through [Bandit](https://overthewire.org/wargames/bandit/), as groundwork for cloud security.
 
-**Progress:** levels 0 → 16 done. Next: 16 → 17.
+**Progress:** levels 0 → 18 done. Next: 18 → 19.
 
 | Level | Topic | Screenshots |
 |---|---|---|
@@ -22,6 +22,8 @@ My notes and screenshots from working through [Bandit](https://overthewire.org/w
 | 13 → 14 | SSH key authentication | [view](proofs/level-13-14) |
 | 14 → 15 | Local service over `telnet` | [view](proofs/level-14-15) |
 | 15 → 16 | TLS with `ncat --ssl` | [view](proofs/level-15-16) |
+| 16 → 17 | Port scan with `nmap`, then `ncat --ssl` | [view](proofs/level-16-17) |
+| 17 → 18 | Comparing files with `diff` | [view](proofs/level-17-18) |
 
 ## Notes
 
