@@ -2,7 +2,7 @@
 
 My notes and screenshots from working through [Bandit](https://overthewire.org/wargames/bandit/), as groundwork for cloud security.
 
-**Progress:** levels 0 → 20 done. Next: 20 → 21.
+**Progress:** levels 0 → 21 done. Next: 21 → 22.
 
 | Level | Topic | Screenshots |
 |---|---|---|
@@ -26,6 +26,7 @@ My notes and screenshots from working through [Bandit](https://overthewire.org/w
 | 17 → 18 | Comparing files with `diff` | [view](proofs/level-17-18) |
 | 18 → 19 | Running `/bin/sh` over `ssh` to skip a `.bashrc` logout | [view](proofs/level-18-19) |
 | 19 → 20 | Setuid binary | [view](proofs/level-19-20) |
+| 20 → 21 | Local listener with `nc` and `suconnect` | [view](proofs/level-20-21) |
 
 ## Notes
 
